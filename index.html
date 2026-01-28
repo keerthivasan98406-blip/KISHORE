@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KISHORE G - Full-stack Web Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Code Rain Background -->
+    <div class="code-rain">
+        <div class="rain-column">function() { return true; }<br>const data = await fetch();<br>if (condition) {<br>&nbsp;&nbsp;console.log('Hello');<br>}<br>let x = 10;<br>for (let i = 0; i < 10; i++) {<br>&nbsp;&nbsp;process(i);<br>}<br>class Component {<br>&nbsp;&nbsp;constructor() {<br>&nbsp;&nbsp;&nbsp;&nbsp;this.state = {};<br>&nbsp;&nbsp;}<br>}<br>import React from 'react';<br>export default App;</div>
+        <div class="rain-column">async function getData() {<br>&nbsp;&nbsp;try {<br>&nbsp;&nbsp;&nbsp;&nbsp;const response = await api();<br>&nbsp;&nbsp;&nbsp;&nbsp;return response.json();<br>&nbsp;&nbsp;} catch (error) {<br>&nbsp;&nbsp;&nbsp;&nbsp;console.error(error);<br>&nbsp;&nbsp;}<br>}<br>const [state, setState] = useState();<br>useEffect(() => {<br>&nbsp;&nbsp;fetchData();<br>}, []);</div>
+        <div class="rain-column">SELECT * FROM users<br>WHERE active = 1;<br>INSERT INTO projects<br>VALUES ('React App');<br>UPDATE users SET<br>last_login = NOW();<br>CREATE TABLE tasks (<br>&nbsp;&nbsp;id INT PRIMARY KEY,<br>&nbsp;&nbsp;title VARCHAR(255)<br>);<br>JOIN projects ON<br>users.id = projects.user_id;</div>
+        <div class="rain-column">npm install react<br>git add .<br>git commit -m "Update"<br>git push origin main<br>docker build -t app .<br>docker run -p 3000:3000<br>yarn start<br>npm run build<br>heroku deploy<br>aws s3 sync</div>
+        <div class="rain-column">&lt;div className="container"&gt;<br>&nbsp;&nbsp;&lt;h1&gt;{title}&lt;/h1&gt;<br>&nbsp;&nbsp;&lt;p&gt;{description}&lt;/p&gt;<br>&lt;/div&gt;<br>const styles = {<br>&nbsp;&nbsp;color: '#ff6b35',<br>&nbsp;&nbsp;fontSize: '16px'<br>};</div>
+        <div class="rain-column">router.get('/api/users', (req, res) => {<br>&nbsp;&nbsp;User.find()<br>&nbsp;&nbsp;&nbsp;&nbsp;.then(users => res.json(users))<br>&nbsp;&nbsp;&nbsp;&nbsp;.catch(err => res.status(500));<br>});<br>app.listen(3000, () => {<br>&nbsp;&nbsp;console.log('Server running');<br>});</div>
+        <div class="rain-column">interface User {<br>&nbsp;&nbsp;id: number;<br>&nbsp;&nbsp;name: string;<br>&nbsp;&nbsp;email: string;<br>}<br>type Props = {<br>&nbsp;&nbsp;children: ReactNode;<br>};<br>enum Status {<br>&nbsp;&nbsp;ACTIVE = 'active',<br>&nbsp;&nbsp;INACTIVE = 'inactive'<br>}</div>
+        <div class="rain-column">body {<br>&nbsp;&nbsp;margin: 0;<br>&nbsp;&nbsp;padding: 0;<br>&nbsp;&nbsp;font-family: Arial;<br>}<br>.container {<br>&nbsp;&nbsp;max-width: 1200px;<br>&nbsp;&nbsp;margin: 0 auto;<br>}<br>@media (max-width: 768px) {<br>&nbsp;&nbsp;.container { width: 100%; }<br>}</div>
+        <div class="rain-column">python manage.py runserver<br>def get_user(request):<br>&nbsp;&nbsp;&nbsp;&nbsp;user = User.objects.get(id=1)<br>&nbsp;&nbsp;&nbsp;&nbsp;return JsonResponse({<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;'name': user.name<br>&nbsp;&nbsp;&nbsp;&nbsp;})<br>class UserSerializer(serializers.ModelSerializer):<br>&nbsp;&nbsp;&nbsp;&nbsp;class Meta:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;model = User</div>
+        <div class="rain-column">import { useState, useEffect } from 'react';<br>const [loading, setLoading] = useState(false);<br>const handleClick = () => {<br>&nbsp;&nbsp;setLoading(true);<br>&nbsp;&nbsp;fetchData().then(() => {<br>&nbsp;&nbsp;&nbsp;&nbsp;setLoading(false);<br>&nbsp;&nbsp;});<br>};</div>
+        <div class="rain-column">git branch feature/new-ui<br>git checkout -b develop<br>git merge main<br>git rebase origin/main<br>git stash<br>git stash pop<br>git log --oneline<br>git diff HEAD~1</div>
+        <div class="rain-column">const express = require('express');<br>const mongoose = require('mongoose');<br>const cors = require('cors');<br>app.use(cors());<br>app.use(express.json());<br>mongoose.connect('mongodb://localhost');</div>
+        <div class="rain-column">FROM node:16<br>WORKDIR /app<br>COPY package*.json ./<br>RUN npm install<br>COPY . .<br>EXPOSE 3000<br>CMD ["npm", "start"]</div>
+        <div class="rain-column">test('should render component', () => {<br>&nbsp;&nbsp;render(&lt;App /&gt;);<br>&nbsp;&nbsp;expect(screen.getByText('Hello')).toBeInTheDocument();<br>});<br>describe('User API', () => {<br>&nbsp;&nbsp;it('should return users', async () => {<br>&nbsp;&nbsp;&nbsp;&nbsp;const response = await request(app).get('/users');<br>&nbsp;&nbsp;&nbsp;&nbsp;expect(response.status).toBe(200);<br>&nbsp;&nbsp;});<br>});</div>
+        <div class="rain-column">const webpack = require('webpack');<br>module.exports = {<br>&nbsp;&nbsp;entry: './src/index.js',<br>&nbsp;&nbsp;output: {<br>&nbsp;&nbsp;&nbsp;&nbsp;path: __dirname + '/dist',<br>&nbsp;&nbsp;&nbsp;&nbsp;filename: 'bundle.js'<br>&nbsp;&nbsp;},<br>&nbsp;&nbsp;module: {<br>&nbsp;&nbsp;&nbsp;&nbsp;rules: [{<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;test: /\.js$/,<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;use: 'babel-loader'<br>&nbsp;&nbsp;&nbsp;&nbsp;}]<br>&nbsp;&nbsp;}<br>};</div>
+        <div class="rain-column">localStorage.setItem('token', jwt);<br>const token = localStorage.getItem('token');<br>sessionStorage.setItem('user', JSON.stringify(user));<br>document.getElementById('app');<br>window.addEventListener('load', init);</div>
+        <div class="rain-column">mutation CreateUser($input: UserInput!) {<br>&nbsp;&nbsp;createUser(input: $input) {<br>&nbsp;&nbsp;&nbsp;&nbsp;id<br>&nbsp;&nbsp;&nbsp;&nbsp;name<br>&nbsp;&nbsp;&nbsp;&nbsp;email<br>&nbsp;&nbsp;}<br>}<br>query GetUsers {<br>&nbsp;&nbsp;users {<br>&nbsp;&nbsp;&nbsp;&nbsp;id<br>&nbsp;&nbsp;&nbsp;&nbsp;name<br>&nbsp;&nbsp;}<br>}</div>
+        <div class="rain-column">pipeline {<br>&nbsp;&nbsp;agent any<br>&nbsp;&nbsp;stages {<br>&nbsp;&nbsp;&nbsp;&nbsp;stage('Build') {<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;steps {<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sh 'npm install'<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;sh 'npm run build'<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;&nbsp;&nbsp;}<br>&nbsp;&nbsp;}<br>}</div>
+        <div class="rain-column">apiVersion: apps/v1<br>kind: Deployment<br>metadata:<br>&nbsp;&nbsp;name: web-app<br>spec:<br>&nbsp;&nbsp;replicas: 3<br>&nbsp;&nbsp;selector:<br>&nbsp;&nbsp;&nbsp;&nbsp;matchLabels:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;app: web<br>&nbsp;&nbsp;template:<br>&nbsp;&nbsp;&nbsp;&nbsp;spec:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;containers:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- name: web<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;image: nginx</div>
+        <div class="rain-column">redis.set('user:1', JSON.stringify(user));<br>const cached = redis.get('user:1');<br>redis.expire('session', 3600);<br>redis.lpush('queue', task);<br>redis.rpop('queue');</div>
+        <div class="rain-column">db.users.find({ active: true });<br>db.users.insertOne({ name: 'John' });<br>db.users.updateMany({}, { $set: { updated: new Date() } });<br>db.users.aggregate([<br>&nbsp;&nbsp;{ $match: { age: { $gte: 18 } } },<br>&nbsp;&nbsp;{ $group: { _id: '$department', count: { $sum: 1 } } }<br>]);</div>
+        <div class="rain-column">aws s3 cp file.txt s3://bucket/<br>aws ec2 describe-instances<br>aws lambda invoke function<br>aws cloudformation deploy<br>aws ecs update-service</div>
+        <div class="rain-column">terraform init<br>terraform plan<br>terraform apply<br>resource "aws_instance" "web" {<br>&nbsp;&nbsp;ami = "ami-12345"<br>&nbsp;&nbsp;instance_type = "t2.micro"<br>}</div>
+        <div class="rain-column">version: '3'<br>services:<br>&nbsp;&nbsp;web:<br>&nbsp;&nbsp;&nbsp;&nbsp;build: .<br>&nbsp;&nbsp;&nbsp;&nbsp;ports:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- "3000:3000"<br>&nbsp;&nbsp;db:<br>&nbsp;&nbsp;&nbsp;&nbsp;image: postgres<br>&nbsp;&nbsp;&nbsp;&nbsp;environment:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;POSTGRES_DB: myapp</div>
+        <div class="rain-column">console.log('Debug info');<br>console.error('Error occurred');<br>console.warn('Warning message');<br>console.table(data);<br>console.time('operation');<br>console.timeEnd('operation');</div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-s">K</span>ishore G
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-content">
+                <h2 class="hero-greeting">HELLO!</h2>
+                <h1 class="hero-name">I'm <span class="highlight">Kishore G</span></h1>
+                <h3 class="hero-title">Full-stack Web Developer</h3>
+                <p class="hero-description">
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. 
+                    Sint nostrum aut vero quibusdam reiciendis nulla. In itaque 
+                    minima dolor laborum qui, impedit odit enim, commodi 
+                    obcaecati vel sequi! Aliquam, amet!
+                </p>
+                <button class="cta-button">Let's talk</button>
+                
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-container">
+                    <div class="orange-circle"></div>
+                    <img src="profile-image.jpg" alt="Kishore G" class="profile-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
